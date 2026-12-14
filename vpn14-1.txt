@@ -1,5 +1,6 @@
 // server
 ## vip
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#H%E1%BA%A0N%20S%E1%BB%AC%20D%E1%BB%A4NG%20:%2014-1-2027
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1117sg.debian13.com:18445?peer=mirrors.ubuntu6.com#%5BSingapore%201%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1120sg3.debian13.com:18445?peer=aptitude.ubuntu6.com#%5BSingapore%203%5D
