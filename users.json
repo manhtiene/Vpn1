@@ -1,0 +1,14 @@
+{
+  "a1b2c3d4e5f6": {
+    "name": "Khach A",
+    "expire": "2027-01-31",
+    "total_gb": 200,
+    "used_gb": 35.5,
+    "groups": ["*"]
+  },
+  "9f8e7d6c5b4a": {
+    "name": "Khach B",
+    "expire": "2027-03-15",
+    "groups": ["free"]
+  }
+}
