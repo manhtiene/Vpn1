@@ -1,7 +1,7 @@
 {
   "tienvpn2027khachA7x9q": {
     "name": "Khach A",
-    "expire": "2027-01-31",
+    "expire": "2027-01-14",
     "total_gb": 500,
     "used_gb": 35.5,
     "groups": ["vip"]
