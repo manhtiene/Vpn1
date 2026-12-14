@@ -1,8 +1,8 @@
-[12/14/2026 8:05 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
-[12/14/2026 8:06 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1117sg.debian13.com:18445?peer=mirrors.ubuntu6.com#%5BSingapore%201%5D
-[12/14/2026 8:07 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1120sg3.debian13.com:18445?peer=aptitude.ubuntu6.com#%5BSingapore%203%5D
-[12/14/2026 8:07 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130hkhk2.debian13.com:40132?peer=rex.ubuntu6.com#%5BSingapore%204%20%5D
-[12/14/2026 8:09 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jp3.debian13.com:18445?peer=security.ubuntu6.com#%5BJapan%201%5D
-[12/14/2026 8:09 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204jp6.debian13.com:18445?peer=repoview.ubuntu6.com#%5BJapan%202%5D
-[12/14/2026 8:09 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp4.debian13.com:40140?peer=squeeze.ubuntu6.com#%5BJapan%203%5D
-[12/14/2026 8:13 PM] 孟进: hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204us.debian13.com:18445?peer=signing.ubuntu6.com#%5BM%E1%BB%B9%20-%20AWS%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1117sg.debian13.com:18445?peer=mirrors.ubuntu6.com#%5BSingapore%201%5D
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1120sg3.debian13.com:18445?peer=aptitude.ubuntu6.com#%5BSingapore%203%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130hkhk2.debian13.com:40132?peer=rex.ubuntu6.com#%5BSingapore%204%20%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jp3.debian13.com:18445?peer=security.ubuntu6.com#%5BJapan%201%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204jp6.debian13.com:18445?peer=repoview.ubuntu6.com#%5BJapan%202%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp4.debian13.com:40140?peer=squeeze.ubuntu6.com#%5BJapan%203%5D
+ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204us.debian13.com:18445?peer=signing.ubuntu6.com#%5BM%E1%BB%B9%20-%20AWS%5D
