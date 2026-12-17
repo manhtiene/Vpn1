@@ -9,3 +9,9 @@ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jp3.debian13.com:18445?peer
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204jp6.debian13.com:18445?peer=repoview.ubuntu6.com#%5BJapan%202%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp4.debian13.com:40140?peer=squeeze.ubuntu6.com#%5BJapan%203%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204us.debian13.com:18445?peer=signing.ubuntu6.com#%5BM%E1%BB%B9%20-%20AWS%5D
+## free
+vless://OmYxMTcyMTQ5LWNkZjctNDMyOC1iOTUxLTdiYjM2ZWFhNzI5NEBrci5hd3MuMTI5ODcuemVucG4ub3JnOjEyMTEx?remarks=%F0%9F%87%BB%F0%9F%87%B3%20Viet%20Nam%201&tls=1&peer=www.hikvision.com&udp=1&pbk=UtSOjBWboHRI48B6jXzfXdfchQ6Vk_VGxr1-0osrDHY&sid=2397e1c0
+vless://OmYxMTcyMTQ5LWNkZjctNDMyOC1iOTUxLTdiYjM2ZWFhNzI5NEBlejEtaGsuaWVwbC5pby52bjo2OTU?remarks=%F0%9F%87%BB%F0%9F%87%B3%20Viet%20Nam%202&tls=1&peer=www.ajitabiweller.jp&udp=1&pbk=qg3BWMkyHQNNMSY6Twmoq7Q8NKQnGG_4PHAMsW8f2Fs&sid=133307f5
+vless://OmYxMTcyMTQ5LWNkZjctNDMyOC1iOTUxLTdiYjM2ZWFhNzI5NEBlenZpZXQudXMxLmFjYzIuemVucG4ub3JnOjEzMDA2?remarks=%F0%9F%87%BB%F0%9F%87%B3%20Viet%20Nam%203&tls=1&peer=www.lonza.com&udp=1&pbk=djJRsFrR16Wcoc1UH8dgBbACt_W8B_Nk7nBdwPNSfBM&sid=2e47c7ee
+hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@hkt.hk.v4.zenpn.org:662?peer=www.apple.com&insecure=1#%F0%9F%87%BB%F0%9F%87%B3Vi%E1%BB%87t%20Nam%204
+hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@aw.sg.v4.zenpn.org:301?peer=www.lonza.com&insecure=1&obfs=salamander&obfs-password=ZGQ1ZTU4ZDhmNWQ2MzYwMA%3D%3D#%F0%9F%87%B8%F0%9F%87%ACSing%20aws
