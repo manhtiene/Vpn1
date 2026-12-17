@@ -9,7 +9,7 @@
   "tienvpn2027khachA7x10": {
     "name": "Khach B",
     "expire": "2027-03-15",
-    "groups": ["vip,free"]
+    "groups": ["vip"]
   },
   "manhtien24ad1": {
     "name": "Khach C",
