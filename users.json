@@ -6,9 +6,15 @@
     "used_gb": 35.5,
     "groups": ["vip"]
   },
-  "9f8e7d6c5b4a": {
+  "manhtien23a1": {
     "name": "Khach B",
     "expire": "2027-03-15",
-    "groups": ["vip"]
+    "groups": ["vip,free"]
+  },
+  "manhtien24ad1": {
+    "name": "Khach C",
+    "expire": "",
+    "groups": ["free"]
   }
 }
+  
