@@ -6,7 +6,7 @@ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219sg.debian13.com:18445?peer=
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219sg4.debian13.com:18445?peer=pristine.ubuntu6.com#%5BSingapore%5D%202
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130hkhk2.debian13.com:40132?peer=rex.ubuntu6.com#%5BSingapore%204%20%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jp3.debian13.com:18445?peer=security.ubuntu6.com#%5BJapan%201%5D
-hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204jp6.debian13.com:18445?peer=repoview.ubuntu6.com#%5BJapan%202%5D
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219jp5.debian13.com:18445?peer=archive.ubuntu6.com#%5BJapan%5D%20%E6%97%A5%E6%9C%AC%202
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp4.debian13.com:40140?peer=squeeze.ubuntu6.com#%5BJapan%203%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204us.debian13.com:18445?peer=signing.ubuntu6.com#%5BM%E1%BB%B9%20-%20AWS%5D
 vless://OmU0Yzg0ZGE0LWQ5YmUtNDk5My04YzU2LTU4MmIzYjkxYWYzYkAxOTguMjU1LjUuMTU1OjgwMDA?remarks=%F0%9F%87%BA%F0%9F%87%B8%20D%E1%BB%B1%20ph%C3%B2ng&tls=1&peer=cdn-dynmedia-1.microsoft.com&udp=1&xtls=2&pbk=QZHTLLxrRtfnhZAGzU0jkSF6BoonuArxBRycu6UMASk&sid=81387af5
