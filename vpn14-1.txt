@@ -5,7 +5,7 @@ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp8.deepseek360.com:40174
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219sg.debian13.com:18445?peer=mirrors.ubuntu6.com#%5BSingapore%5D%201
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219sg4.debian13.com:18445?peer=pristine.ubuntu6.com#%5BSingapore%5D%202
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130hkhk2.debian13.com:40132?peer=rex.ubuntu6.com#%5BSingapore%204%20%5D
-hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jp3.debian13.com:18445?peer=security.ubuntu6.com#%5BJapan%201%5D
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219jp4.debian13.com:18445?peer=dpkg.ubuntu6.com#%5BJapan%5D%20%E6%97%A5%E6%9C%AC1
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219jp5.debian13.com:18445?peer=archive.ubuntu6.com#%5BJapan%5D%20%E6%97%A5%E6%9C%AC%202
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp4.debian13.com:40140?peer=squeeze.ubuntu6.com#%5BJapan%203%5D
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1204us.debian13.com:18445?peer=signing.ubuntu6.com#%5BM%E1%BB%B9%20-%20AWS%5D
