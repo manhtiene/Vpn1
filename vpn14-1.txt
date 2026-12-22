@@ -2,7 +2,7 @@
 ## vip
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#H%E1%BA%A0N%20S%E1%BB%AC%20D%E1%BB%A4NG%20:%2014-1-2027
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D%202
-hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp8.deepseek360.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#%F0%9F%87%BB%F0%9F%87%B3Vi%E1%BB%87t%20Nam%203
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219sg.debian13.com:18445?peer=mirrors.ubuntu6.com#%5BSingapore%5D%201
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1219sg4.debian13.com:18445?peer=pristine.ubuntu6.com#%5BSingapore%5D%202
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130hkhk2.debian13.com:40132?peer=rex.ubuntu6.com#%5BSingapore%204%20%5D
