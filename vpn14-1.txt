@@ -6,6 +6,8 @@ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222sg3.debian13.com:18445?peer
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222sg4.debian13.com:18445?peer=pristine.ubuntu6.com#%5BSingapore%5D%20%E6%96%B0%E5%8A%A0%E5%9D%A12
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40131?peer=buzz.ubuntu6.com#%5BSingapore%5D%20%E6%96%B0%E5%8A%A0%E5%9D%A1%203
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222jp5.debian13.com:18445?peer=archive.ubuntu6.com#%5BJapan%5D%20%E6%97%A5%E6%9C%AC
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222kr.debian13.com:18445?peer=repo.ubuntu6.com#%5BKorea%5D%20H%C3%A0n%20Qu%E1%BB%91c
+hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40152?peer=cowbuilder.ubuntu6.com#%5BTW%5D%20%C4%90%C3%A0i%20Loan
 vless://OmU0Yzg0ZGE0LWQ5YmUtNDk5My04YzU2LTU4MmIzYjkxYWYzYkAxOTguMjU1LjUuMTU1OjgwMDA?remarks=%F0%9F%87%BA%F0%9F%87%B8%20D%E1%BB%B1%20ph%C3%B2ng&tls=1&peer=cdn-dynmedia-1.microsoft.com&udp=1&xtls=2&pbk=QZHTLLxrRtfnhZAGzU0jkSF6BoonuArxBRycu6UMASk&sid=81387af5
 ## free
 vless://OmYxMTcyMTQ5LWNkZjctNDMyOC1iOTUxLTdiYjM2ZWFhNzI5NEBrci5hd3MuMTI5ODcuemVucG4ub3JnOjEyMTEx?remarks=Viet%20Nam%201&tls=1&peer=www.hikvision.com&udp=1&pbk=UtSOjBWboHRI48B6jXzfXdfchQ6Vk_VGxr1-0osrDHY&sid=2397e1c0
