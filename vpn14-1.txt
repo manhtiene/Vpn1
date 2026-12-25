@@ -3,6 +3,8 @@
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#H%E1%BA%A0N%20S%E1%BB%AC%20D%E1%BB%A4NG%20:%2014-1-2027
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D%202
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222sg3.debian13.com:18445?peer=aptitude.ubuntu6.com#%5BSingapore%5D%20%E6%96%B0%E5%8A%A0%E5%9D%A11
+anytls://f1172149-cdf7-4328-b951-7bb36eaa7294@kr.aws.12987.zenpn.org:12001?peer=www.nxp.com&insecure=1&udp=1#%F0%9F%87%BB%F0%9F%87%B3%20VietNam%203
+hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@hkt.hk.v4.zenpn.org:662?peer=www.apple.com&insecure=1#%F0%9F%87%BB%F0%9F%87%B3Vi%E1%BB%87t%20Nam%204
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222sg4.debian13.com:18445?peer=pristine.ubuntu6.com#%5BSingapore%5D%20%E6%96%B0%E5%8A%A0%E5%9D%A12
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40131?peer=buzz.ubuntu6.com#%5BSingapore%5D%20%E6%96%B0%E5%8A%A0%E5%9D%A1%203
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1222jp5.debian13.com:18445?peer=archive.ubuntu6.com#%5BJapan%5D%20%E6%97%A5%E6%9C%AC
