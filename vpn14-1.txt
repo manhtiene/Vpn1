@@ -1,6 +1,6 @@
 // server
 ## vip
-#việt nam
+#việt nam1
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1130jpjp7.debian13.com:40174?peer=cdbs.ubuntu6.com#H%E1%BA%A0N%20S%E1%BB%AC%20D%E1%BB%A4NG%20:%2014-1-2027
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@122651hk.deepseek16.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D%201
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D%202
