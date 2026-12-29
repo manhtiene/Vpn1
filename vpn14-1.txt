@@ -25,3 +25,4 @@ hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@hkt.hk.v4.zenpn.org:662?peer=ww
 hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@aw.sg.v4.zenpn.org:301?peer=www.lonza.com&insecure=1&obfs=salamander&obfs-password=ZGQ1ZTU4ZDhmNWQ2MzYwMA%3D%3D#%F0%9F%87%B8%F0%9F%87%ACSing%20aws
 hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@ezviet.lino.v4.zenpn.org:223?peer=www.nxp.com&insecure=1&obfs=salamander&obfs-password=ZmQxNzNiNjAxNDQ5MWMxNg%3D%3D#Nh%E1%BA%ADt%20B%E1%BA%A3n
 hysteria2://f1172149-cdf7-4328-b951-7bb36eaa7294@ezviet.us1.accnha.zenpn.org:336?peer=www.korg.com&insecure=1&obfs=salamander&obfs-password=ZDQxZDhjZDk4ZjAwYjIwNA%3D%3D#M%C4%A9
+vless://OmRmODdlYWExLWIzMmYtNGQyOS05ZjBlLTE0Yjg3MTA3ZGZlNkBjaHVpeHVldmw1LmJsb3dpbmdzbm93Y2xvdWRzLmNjOjQ0Mw?remarks=%F0%9F%87%B8%F0%9F%87%AC%E6%96%B0%E5%8A%A0%E5%9D%A101&tls=1&peer=download-porter.hoyoverse.com&udp=1&xtls=2&pbk=230FTZ3Ru5jE7nCLs4KAhEQiBM_EpBp7O9_NG3u7ERc&sid=d5740dcf
