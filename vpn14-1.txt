@@ -19,3 +19,5 @@ hysteria2://a865e1f1-986f-46d9-b481-3f5eff5bb082@198.255.5.157:61265?peer=www.mi
 ## free
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D%202
 trojan://616874bc-020a-482e-9e4c-58be94eb9581@mc2asstnt5asa2a.signal-iot.net:8458?allowInsecure=1&peer=is1-ssl.mzstatic.com#%F0%9F%87%BB%F0%9F%87%B3%20Vi%E1%BB%87t%20Nam
+## free1
+hysteria2://6a767749-dcfa-4810-b446-c535c17fc306@082974kr.deepseek16.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
