@@ -20,6 +20,7 @@ hysteria2://a865e1f1-986f-46d9-b481-3f5eff5bb082@198.255.5.157:61265?peer=www.mi
 hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D%202
 trojan://616874bc-020a-482e-9e4c-58be94eb9581@mc2asstnt5asa2a.signal-iot.net:8458?allowInsecure=1&peer=is1-ssl.mzstatic.com#%F0%9F%87%BB%F0%9F%87%B3%20Vi%E1%BB%87t%20Nam
 ## free1
+vless://bm9uZTpjNGZmM2Y0NC1kMTRlLTQ1ZDItYmZlOC05MWExZGE3ZTVhOTBAa3IuYXdzLjEyOTg3LnplbnBuLm9yZzo2MDAwMA?remarks=%F0%9F%87%BB%F0%9F%87%B3%20VietNam%20Ultra2&tls=1&peer=www.korg.com&udp=1&pbk=yEvKehBw-iRTltqVkS5LeGeP-XOYd-UmJputOU-Tn10&sid=bf5a1755
 hysteria2://6a767749-dcfa-4810-b446-c535c17fc306@082974kr.deepseek16.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
 vless://OjJlMDNiNGY2LWI5NDQtNDM1Yy1iNzdkLWUwODExZmMzZjVmNUBrYi5hd3M0Lnl5ZGpjLnRvcDo0NDM?remarks=%F0%9F%87%B8%F0%9F%87%ACSing&tls=1&peer=iosapps.itunes.apple.com&udp=1&xtls=2&pbk=ppMIEu4LorV2eeKckT4IsERcczleBY14mzeKbNK_qj8&sid=51ed34c9
 vless://OjJlMDNiNGY2LWI5NDQtNDM1Yy1iNzdkLWUwODExZmMzZjVmNUBrYi5hd3M0Lnl5ZGpjLnRvcDo0NDM?remarks=%F0%9F%87%B8%F0%9F%87%ACSing%202&tls=1&peer=iosapps.itunes.apple.com&udp=1&xtls=2&pbk=ppMIEu4LorV2eeKckT4IsERcczleBY14mzeKbNK_qj8&sid=51ed34c9
