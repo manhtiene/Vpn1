@@ -21,3 +21,7 @@ hysteria2://f745a479-a650-4dc9-8845-dcf005bc3c81@1006sgsg2.qianwen7.com:40174?pe
 trojan://616874bc-020a-482e-9e4c-58be94eb9581@mc2asstnt5asa2a.signal-iot.net:8458?allowInsecure=1&peer=is1-ssl.mzstatic.com#%F0%9F%87%BB%F0%9F%87%B3%20Vi%E1%BB%87t%20Nam
 ## free1
 hysteria2://6a767749-dcfa-4810-b446-c535c17fc306@082974kr.deepseek16.com:40174?peer=cdbs.ubuntu6.com#%5BVietnam%5D
+vless://OjJlMDNiNGY2LWI5NDQtNDM1Yy1iNzdkLWUwODExZmMzZjVmNUBrYi5hd3M0Lnl5ZGpjLnRvcDo0NDM?remarks=%F0%9F%87%B8%F0%9F%87%ACSing&tls=1&peer=iosapps.itunes.apple.com&udp=1&xtls=2&pbk=ppMIEu4LorV2eeKckT4IsERcczleBY14mzeKbNK_qj8&sid=51ed34c9
+vless://OjJlMDNiNGY2LWI5NDQtNDM1Yy1iNzdkLWUwODExZmMzZjVmNUBrYi5hd3M0Lnl5ZGpjLnRvcDo0NDM?remarks=%F0%9F%87%B8%F0%9F%87%ACSing%202&tls=1&peer=iosapps.itunes.apple.com&udp=1&xtls=2&pbk=ppMIEu4LorV2eeKckT4IsERcczleBY14mzeKbNK_qj8&sid=51ed34c9
+vless://OjJlMDNiNGY2LWI5NDQtNDM1Yy1iNzdkLWUwODExZmMzZjVmNUAxMzQuMTk1LjEwMS4xODc6NDQz?remarks=%F0%9F%87%BA%F0%9F%87%B8M%C4%A9&tls=1&peer=iosapps.itunes.apple.com&udp=1&xtls=2&pbk=PuA87-QwgLpJr4WyqC0e2aMFShkeovMT6recdpHPaSc&sid=67af2e70
+vless://OjJlMDNiNGY2LWI5NDQtNDM1Yy1iNzdkLWUwODExZmMzZjVmNUAxMzQuMTk1LjEwMS4xODc6NDQz?remarks=%F0%9F%87%BA%F0%9F%87%B8m%C4%A9%202&tls=1&peer=iosapps.itunes.apple.com&udp=1&xtls=2&pbk=PuA87-QwgLpJr4WyqC0e2aMFShkeovMT6recdpHPaSc&sid=67af2e70
